@@ -1,0 +1,105 @@
+.list {
+  display: grid;
+  gap: 32px;
+}
+
+.card {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: 40px;
+  align-items: center;
+  padding: 24px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+}
+
+.imageLink {
+  display: block;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.image {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: transform 0.3s;
+}
+
+.imageLink:hover .image {
+  transform: scale(1.02);
+}
+
+.body {
+  padding-right: 16px;
+}
+
+.title {
+  margin: 0;
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.description {
+  margin: 12px 0 0;
+  line-height: 1.8;
+  color: var(--text-sub);
+}
+
+.points {
+  margin: 20px 0 0;
+  padding-left: 1.2em;
+  font-size: 0.92rem;
+  line-height: 1.8;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tags li {
+  padding: 3px 10px;
+  font-family: var(--font-inter);
+  font-size: 0.8rem;
+  color: var(--text-sub);
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+
+.links {
+  display: flex;
+  gap: 24px;
+  margin-top: 28px;
+  font-family: var(--font-inter);
+  font-weight: 600;
+}
+
+.links a {
+  border-bottom: 1px solid var(--line-strong);
+  transition: border-color 0.15s, color 0.15s;
+}
+
+.links a:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+@media (max-width: 860px) {
+  .card {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 16px;
+  }
+
+  .body {
+    padding: 0 8px 8px;
+  }
+}

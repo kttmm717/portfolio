@@ -1,0 +1,30 @@
+.footer {
+  border-top: 1px solid var(--line);
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: min(var(--content-width), 100% - 48px);
+  margin: 0 auto;
+  padding: 40px 0;
+  font-family: var(--font-inter);
+  font-size: 0.85rem;
+  color: var(--text-sub);
+}
+
+.github {
+  font-weight: 600;
+  color: var(--text);
+}
+
+.github:hover {
+  color: var(--accent);
+}
+
+@media (max-width: 640px) {
+  .inner {
+    width: calc(100% - 32px);
+  }
+}

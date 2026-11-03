@@ -1,0 +1,12 @@
+.body {
+  max-width: 40em;
+  line-height: 2;
+}
+
+.body p {
+  margin: 0;
+}
+
+.body p + p {
+  margin-top: 1.25em;
+}
