@@ -2,6 +2,8 @@
 
 Webエンジニア Tomomi のポートフォリオサイトです。自己紹介・スキル・作品・経歴をまとめています。
 
+**公開URL**: https://kttmm717-portfolio.vercel.app
+
 ## 使用技術
 
 - Next.js（App Router、静的生成）
