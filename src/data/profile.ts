@@ -1,3 +1,4 @@
+import householdBudgetImage from "@/assets/works/household-budget.png";
 import typingGameImage from "@/assets/works/typing-game.png";
 import type { StaticImageData } from "next/image";
 
@@ -95,9 +96,25 @@ export type Work = {
   tags: string[];
   demoUrl: string;
   codeUrl: string;
+  note?: string; // デモアカウントなど、見る人への補足
 };
 
 export const works: Work[] = [
+  {
+    title: "家計簿アプリ",
+    description: "収入・支出を記録して、月ごとの推移やカテゴリ別の支出をグラフで確認できる家計簿アプリです。",
+    points: [
+      "Next.js（App Router）と Laravel API を分けた構成で、ログイン機能とユーザーごとのデータ分離を実装",
+      "認証トークンを httpOnly Cookie に保存し、API 呼び出しを Server Actions に集約して XSS に配慮",
+      "集計 API とグラフをライブラリを使わずに自作し、色覚の多様性に配慮した配色を検証",
+      "PHPUnit による Feature テストと、Vercel / Render / Neon へのデプロイ",
+    ],
+    image: householdBudgetImage,
+    tags: ["Next.js", "TypeScript", "Tailwind CSS", "Laravel", "PHP", "PostgreSQL"],
+    demoUrl: "https://household-budget-one-mocha.vercel.app",
+    codeUrl: "https://github.com/kttmm717/household-budget",
+    note: "デモアカウント：demo@example.com / password（サーバーが休止中の場合、初回の表示に30秒ほどかかります）",
+  },
   {
     title: "日本語タイピングゲーム",
     description: "60秒で何文字打てるかに挑戦する、ローマ字入力のタイピングゲームです。",

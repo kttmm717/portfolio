@@ -31,6 +31,7 @@ export function Works() {
                   <li key={tag}>{tag}</li>
                 ))}
               </ul>
+              {work.note && <p className={styles.note}>{work.note}</p>}
               <div className={styles.links}>
                 <a href={work.demoUrl} target="_blank" rel="noreferrer">
                   Demo ↗
